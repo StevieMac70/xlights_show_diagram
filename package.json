@@ -1,0 +1,46 @@
+{
+  "name": "xlights-controller-power-map",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Windows desktop app for mapping xLights controllers, props, ports, and power supplies.",
+  "author": "xLights Controller Power Map contributors",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/StevieMac70/xlights_show_diagram.git"
+  },
+  "main": "main.cjs",
+  "scripts": {
+    "start": "electron .",
+    "dist:win": "electron-builder --win portable"
+  },
+  "devDependencies": {
+    "electron": "^45.6.1",
+    "electron-builder": "^26.18.0"
+  },
+  "build": {
+    "appId": "com.xlights.controllerpowermap",
+    "productName": "xLights Controller Power Map",
+    "asar": true,
+    "files": [
+      "app.js",
+      "index.html",
+      "main.cjs",
+      "styles.css",
+      "README.md",
+      "package.json"
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        }
+      ]
+    },
+    "directories": {
+      "output": "release"
+    }
+  }
+}
